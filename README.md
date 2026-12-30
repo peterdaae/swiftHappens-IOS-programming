@@ -16,3 +16,12 @@ small feature from a lecture.
 ## Running
 
 Open `SwiftHappens.xcodeproj` in Xcode 26 or later and run it on a simulator or device.
+
+## Credits
+
+- The features follow exercises from the iOS programming course at Kristiania.
+- Movie posters are loaded from [TMDB](https://www.themoviedb.org/). This app uses TMDB images
+  but is not endorsed or certified by TMDB.
+- Bitcoin prices come from the [CoinGecko API](https://www.coingecko.com/en/api).
+- Pokémon is a trademark of Nintendo, Creatures and Game Freak. Instagram is a trademark of
+  Meta. This is a student project and is not affiliated with any of them.
